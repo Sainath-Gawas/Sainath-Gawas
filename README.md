@@ -5,7 +5,7 @@ I'm an Information Technology and Engineering student specializing in Data Scien
 - **Programming Languages:** C, C++, Java, Python
 - **Web Development:** HTML, CSS, JavaScript, React, Tailwind CSS, Node.js, Express.js, Vite
 - **Data Science & Analytics:** NumPy, Pandas, Matplotlib
-- **Databases:** MySQL, SQLite, Firebase
+- **Databases:** MySQL, SQLite, PostgreSQL, Firebase
 - **App Development:** Flutter
 - **Tools:** Git, GitHub, VS Code, Postman, Cloudflare Pages, Render
 - **Design:** Figma, Canva
