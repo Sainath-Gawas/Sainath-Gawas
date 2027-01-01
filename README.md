@@ -35,8 +35,9 @@ A full-stack web application connecting food donors, recipient NGOs, and communi
 - **Tech:** React, Tailwind CSS, Node.js, Express.js, PostgreSQL
 
 ### VolunTrack
-Full-stack volunteer opportunity directory with MongoDB `$facet` aggregation analytics, atomic `$inc` sign-ups, and 4-digit PIN controls for organizers.
-- **Tech:** React, Tailwind CSS, Node.js, Express.js, MongoDB Atlas
+A full-stack MERN web application designed to streamline community volunteering. VolunTrack empowers organizations to post opportunities, manage volunteer capacities and track community impact in real-time through a secure, PIN-authorized dashboard.
+- **Tech:** React, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Clodflare Pages, Render
+- [Live](https://voluntrack.pages.dev/)
 
 ### MyRupee
 Offline desktop personal finance and expense tracker with local database storage.
