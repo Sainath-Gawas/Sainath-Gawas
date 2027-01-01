@@ -26,14 +26,6 @@ Static product catalog and WhatsApp ordering site for **Barve's** (`Ganesh Cashe
 - [Visit](https://barves.pages.dev/)
 - **Tech:** React, TypeScript, Vite, Tailwind CSS, React Router, Cloudflare Pages
 
-### FoodBridge
-A full-stack web application connecting food donors, recipient NGOs, and community hubs to streamline surplus food donation and recovery across Goa.
-- Implemented role-based authentication for four user roles with dedicated dashboards and protected routes.
-- Developed a food donation and recovery workflow (Available → Reserved → Recovered) with 4-digit OTP-based handover verification.
-- Built NGO verification, community hub management, disaster relief meal-pledge campaigns and administrative audit logs.
-- Integrated REST APIs with PostgreSQL for data management and transaction tracking.
-- **Tech:** React, Tailwind CSS, Node.js, Express.js, PostgreSQL
-
 ### VolunTrack
 A full-stack MERN web application designed to streamline community volunteering. VolunTrack empowers organizations to post opportunities, manage volunteer capacities and track community impact in real-time through a secure, PIN-authorized dashboard.
 - **Tech:** React, Tailwind CSS, Node.js, Express.js, MongoDB Atlas, Clodflare Pages, Render
