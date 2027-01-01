@@ -1,4 +1,4 @@
-I'm an Information Technology and Engineering student specializing in Data Science, interested in software development, data analytics, and machine learning. I enjoy building practical projects, understanding how systems work, and learning through hands-on development.
+I'm pursuing a Bachelor's degree in Information Technology & Engineering, with a specialization in Data Science. I'm interested in software development, data analytics and machine learning. I enjoy building projects, exploring how systems work and applying what I learn to solve real-world problems.
 
 ## Technical Skills
 
