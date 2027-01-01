@@ -43,6 +43,8 @@ A full-stack MERN web application designed to streamline community volunteering.
 ### MyRupee
 Offline desktop personal finance and expense tracker with local database storage.
 - **Tech:** Java Swing, SQLite (JDBC)
+- [GitHub](https://github.com/Sainath-Gawas/MyRupee)
+
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sainath-gawas-01093b318)
